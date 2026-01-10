@@ -6,7 +6,7 @@
 ██║  ███╗╚██████╔╝███████╔╝██║  ███╗██║   ██║██║     ██║   ██║
 ╚═╝  ╚══╝ ╚═════╝ ╚══════╝ ╚═╝  ╚══╝╚═╝   ╚═╝╚═╝     ╚═╝   ╚═╝
 ```
-[![Open Source](https://img.shields.io/badge/Open%20Source-Contributions%20welcome-blue)](https://github.com/kodkafa/blob/main/CONTRIBUTING.md)
+[![Open Source](https://img.shields.io/badge/Open%20Source-Contributions%20welcome-blue)](https://github.com/kodkafa/.github/blob/main/CONTRIBUTING.md)
 
 
 **KODKAFA** is a non-commercial, independent open-source initiative focused on developer tooling. 
@@ -96,7 +96,7 @@ We welcome contributions—ideas, bug reports, documentation improvements, and P
 - For UI-specific rules, see: https://github.com/kodkafa/ui/blob/main/CONTRIBUTING.md
 
 If you’re unsure where to start, open an issue describing your use-case and constraints.
-[CONTRIBUTING.md](CONTRIBUTING.md)
+[CONTRIBUTING.md](https://github.com/kodkafa/.github/blob/main/CONTRIBUTING.md)
 
 ## Contact
 
